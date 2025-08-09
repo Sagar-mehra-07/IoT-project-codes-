@@ -1,0 +1,3 @@
+this is my iot project with node mcu 
+upload the code to your node mcu and see magic
+you can change web design wifi name and password according to your wish...
